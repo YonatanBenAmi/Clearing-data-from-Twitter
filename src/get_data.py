@@ -8,7 +8,10 @@ class GetData:
     def get_df(self):
         return self.df
     
+    def get_column(self, column="Biased"):
+        return self.df[column]
     
+
 
 
 
